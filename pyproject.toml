@@ -1,0 +1,23 @@
+[project]
+name = "ruff-rule-annotator"
+version = "0.1.0"
+description = "Produces Ruff select and ignore lists annotated with human-readable names"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-box>=7.3.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.13.1",
+    "ty>=0.0.1a21",
+]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+   'D203', # incorrect-blank-line-before-class
+   'D212', # multi-line-summary-first-line
+   'T201', # print
+]
